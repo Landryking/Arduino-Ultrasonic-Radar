@@ -1,0 +1,52 @@
+Ultrasonic Radar System – Arduino & Python
+
+Projektbeschreibung
+
+Dieses Projekt ist ein ultraschallbasiertes Radarsystem zur Echtzeit-Erkennung und Visualisierung von Hindernissen.
+
+Ein Arduino Mega 2560 steuert einen Servomotor und einen Ultraschallsensor. Die erfassten Messdaten werden über eine serielle Schnittstelle an ein Python-Programm übertragen und grafisch dargestellt.
+
+Funktionen
+
+- Automatischer Scan von 0° bis 180°.
+- Hinderniserkennung mittels Ultraschallsensor.
+- Echtzeit-Datenübertragung zwischen Arduino und Python.
+- Grafische Radarvisualisierung mit Matplotlib.
+- Dynamische Farbcodierung nach Entfernung.
+- Sicherheitszonen für Hindernisse.
+- Statusmeldungen: DANGER, WARNING und SAFE.
+- Anzeige der erkannten Messpunkte.
+- Anzeige des nächstgelegenen Hindernisses.
+- Speicherung der Messpunkte für einen kurzen Zeitraum.
+
+Sicherheitszonen
+
+Entfernung| Farbe| Status
+0–20 cm| Rot| DANGER
+20–50 cm| Orange| WARNING
+50–100 cm| Grün| SAFE
+
+Verwendete Technologien
+
+- Python
+- Arduino IDE / C++
+- NumPy
+- Matplotlib
+- Serielle Kommunikation
+
+Hardware
+
+- Arduino Mega 2560
+- HC-SR04 Ultraschallsensor
+- Servomotor
+- Verbindungskabel
+
+Projektziel
+
+Ziel dieses Projekts ist es, praktische Kenntnisse in den Bereichen Mikrocontroller-Programmierung, Sensorik, Aktorik, Datenverarbeitung und Echtzeitvisualisierung zu entwickeln.
+
+Mögliche Erweiterungen
+
+- Automatische Hindernisvermeidung
+- Erweiterte Richtungsbestimmung
+- Integration in ein autonomes Robotersystem
